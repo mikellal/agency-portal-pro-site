@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Documentation — Agency Client Portal Pro</title><meta name="description" content="Install and configure Agency Client Portal Pro: CRM, proposals, invoices, time tracking and white-label client portal for WordPress.">
+<style>
+:root{--bg:#0b1220;--card:#111a2e;--line:#22304d;--text:#e8eefc;--muted:#9fb0d0;--accent:#6d5cff;--accent2:#00c2a8}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.65}
+a{color:#8ab4ff;text-decoration:none}a:hover{text-decoration:underline}
+header{position:sticky;top:0;background:rgba(11,18,32,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:10}
+.nav{max-width:1080px;margin:auto;display:flex;gap:22px;align-items:center;padding:16px 20px;flex-wrap:wrap}
+.logo{font-weight:800;color:var(--text);font-size:18px}.logo span{color:var(--accent2)}
+.nav a{color:var(--muted);font-weight:600}.nav a.active{color:#fff}
+main{max-width:1080px;margin:auto;padding:48px 20px 70px}
+h1{font-size:42px;line-height:1.15;margin:0 0 12px}h2{font-size:26px;margin:38px 0 10px}h3{font-size:19px;margin:26px 0 8px}
+.lead{color:var(--muted);font-size:18px;max-width:760px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin:28px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+.card h3{margin-top:0}.muted{color:var(--muted)}
+code{background:#0a0f1c;border:1px solid var(--line);padding:2px 7px;border-radius:6px;font-size:.92em}
+pre{background:#0a0f1c;border:1px solid var(--line);border-radius:12px;padding:16px;overflow:auto}
+table{width:100%;border-collapse:collapse;margin:16px 0}th,td{border:1px solid var(--line);padding:10px 12px;text-align:left}th{background:var(--card)}
+.badge{display:inline-block;background:rgba(0,194,168,.15);color:var(--accent2);padding:3px 10px;border-radius:999px;font-size:13px;font-weight:700}
+.btn{display:inline-block;background:var(--accent);color:#fff;padding:12px 22px;border-radius:10px;font-weight:700}
+footer{border-top:1px solid var(--line);color:var(--muted);padding:28px 20px;text-align:center}
+ol li,ul li{margin:6px 0}
+</style></head><body>
+<header><nav class="nav"><a class="logo" href="../">Agency Client Portal <span>Pro</span></a><a class="" href="../">Home</a><a class="active" href="../docs/">Documentation</a><a class="" href="../changelog/">Changelog</a><a class="" href="../support/">Support</a><a class="" href="../redeem/">Redeem</a></nav></header>
+<main>
+<span class="badge">Documentation · Version 1.0.0</span>
+<h1>Agency Client Portal Pro documentation</h1>
+<p class="lead">Install, configure and run your agency CRM, proposals, invoices, time tracking and white-label client portal inside WordPress.</p>
+<div class="grid">
+<div class="card"><h3>Requirements</h3><p class="muted">WordPress 6.0+, PHP 7.4+. No external dependencies. Works with standard WordPress hosting.</p></div>
+<div class="card"><h3>License</h3><p class="muted">Activate under <strong>Client Portal → Settings &amp; License</strong> with your <code>ACP-XXXX-XXXX-XXXX</code> key.</p></div>
+<div class="card"><h3>Support</h3><p class="muted">Email <a href="mailto:mikellaly1520@gmail.com">mikellaly1520@gmail.com</a> — replies within one business day.</p></div>
+</div>
+
+<h2>1. Installation</h2>
+<ol>
+<li>Download the plugin ZIP from your purchase email or redemption page.</li>
+<li>In WordPress admin go to <strong>Plugins → Add New → Upload Plugin</strong> and choose the ZIP.</li>
+<li>Click <strong>Install Now</strong>, then <strong>Activate</strong>.</li>
+<li>Open <strong>Client Portal</strong> in the admin menu — the dashboard appears with KPI cards, pipeline chart and recent activity.</li>
+<li>Go to <strong>Client Portal → Settings &amp; License</strong>, paste your license key and save.</li>
+</ol>
+
+<h2>2. First setup (5 minutes)</h2>
+<ol>
+<li><strong>White-label:</strong> set your portal title, logo URL, brand color and footer text in Settings.</li>
+<li><strong>Clients:</strong> add your first client with name, company and email.</li>
+<li><strong>Client login:</strong> create a WordPress user with the <strong>Agency Client</strong> role using the <em>same email</em> as the client record. The portal matches by email, so each client only ever sees their own data.</li>
+<li><strong>Portal page:</strong> create a page (for example “Client Portal”), add the shortcode below, publish it and share the link with clients.</li>
+</ol>
+<pre>[acp_portal]</pre>
+
+<h2>3. Leads CRM</h2>
+<p>Track prospects through six pipeline stages: New, Contacted, Qualified, Proposal, Won and Lost. Search and filter by stage, open any lead to edit value, source and notes, and export the current view to CSV for reporting or import into other tools.</p>
+
+<h2>4. Clients, projects and tasks</h2>
+<p>Each client record holds contact details and links to their projects. Projects have status, due dates, budget and a task list with progress bars, so both your team and the client can see exactly where work stands.</p>
+
+<h2>5. Proposals and contracts (e-sign)</h2>
+<p>Create a proposal or contract, assign it to a client, and it appears in their portal. The client accepts by typing their full name; the plugin records the name, timestamp and IP address, marks the document signed and emails you a notification.</p>
+
+<h2>6. Invoices and payments</h2>
+<ul>
+<li>Line items, tax rate, due date and recurring flag per invoice.</li>
+<li>Paste a <strong>Stripe Payment Link</strong> or <strong>PayPal</strong> link — clients get a Pay button in the portal and on the print view.</li>
+<li>Statuses: Draft, Sent, Paid, Overdue. Export invoices to CSV at any time.</li>
+</ul>
+
+<h2>7. Time tracking</h2>
+<p>Log time entries against projects with an hourly rate. Totals roll up per project so you can bill accurately and see which clients consume the most hours.</p>
+
+<h2>8. REST API</h2>
+<p>Authenticated endpoints for automation and integrations. Requests require a user with the <code>manage_acp</code> capability — WordPress Application Passwords work well.</p>
+<table><tr><th>Endpoint</th><th>Methods</th><th>Purpose</th></tr>
+<tr><td><code>/wp-json/acp/v1/leads</code></td><td>GET, POST</td><td>List and create leads</td></tr>
+<tr><td><code>/wp-json/acp/v1/projects</code></td><td>GET, POST</td><td>List and create projects</td></tr>
+<tr><td><code>/wp-json/acp/v1/invoices</code></td><td>GET, POST</td><td>List and create invoices</td></tr></table>
+
+<h2>9. Roles, security and data</h2>
+<ul>
+<li>Admins manage everything; the Agency Client role only sees the portal.</li>
+<li>All forms use WordPress nonces, capability checks, sanitization and escaping.</li>
+<li>Activity log keeps the latest 200 events. Uninstalling removes plugin data cleanly.</li>
+<li>Translation-ready with a bundled .pot file.</li>
+</ul>
+
+<h2>10. Troubleshooting</h2>
+<h3>A client sees an empty portal</h3>
+<p>Check the WordPress user email exactly matches the email on the client record, and that the user has the Agency Client role.</p>
+<h3>Emails are not arriving</h3>
+<p>The plugin uses <code>wp_mail</code>. Install an SMTP plugin (for example WP Mail SMTP) if your host restricts outgoing mail.</p>
+<h3>License will not activate</h3>
+<p>Copy the full key including dashes (<code>ACP-XXXX-XXXX-XXXX</code>) with no spaces. Still stuck? Email <a href="mailto:mikellaly1520@gmail.com">support</a> with your order receipt.</p>
+<p style="margin-top:36px"><a class="btn" href="../support/">Contact support</a></p>
+</main>
+<footer>Agency Client Portal Pro by Karim Ali · <a href="mailto:mikellaly1520@gmail.com">mikellaly1520@gmail.com</a> · <a href="../docs/">Docs</a> · <a href="../changelog/">Changelog</a> · <a href="../support/">Support</a></footer>
+</body></html>
